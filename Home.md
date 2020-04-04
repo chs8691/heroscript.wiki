@@ -89,30 +89,31 @@ $ Mapped all (8) Velohero's to Strava's equipments by name.
 
 Use list to show the created data. It shoud be something like this:
 
-`$ venv/bin/python main.py masterdata --list`
-`TYPES`
-  `Velohero-ID   75109: Etappe `
-  `Velohero-ID    7437: Family `
-  `Velohero-ID    7434: Kollegenrunde `
-  `Velohero-ID    7436: Leistungstest `
-  `Velohero-ID    7433: Pendel <=== Maps STRAVA commute flag`
-  `Velohero-ID    7435: Rolle <=== Maps STRAVA indoor flag`
-  `Velohero-ID    7431: Training <=== Default type, with no special behavior`
-  `Velohero-ID    7432: Wettkampf <=== Flag STRAVA activity as a Competition`
+> $ venv/bin/python main.py masterdata --list`
+> TYPES
+  Velohero-ID   75109: Etappe 
+  Velohero-ID    7437: Family 
+  Velohero-ID    7434: Kollegenrunde 
+  Velohero-ID    7436: Leistungstest 
+  Velohero-ID    7433: Pendel <=== Maps STRAVA commute flag
+  Velohero-ID    7435: Rolle <=== Maps STRAVA indoor flag
+  Velohero-ID    7431: Training <=== Default type, with no special behavior
+  Velohero-ID    7432: Wettkampf <=== Flag STRAVA activity as a Competition
 
-`EQUIPMENTS`
-    `VELOHERO-ID | STRAVA-ID  | ACTIVITY TYPE        | TRAINING TYPE        | NAME `
-  `Shoes`
-     `17836      | g5418148   | run                  | None                 | Laufschuhe Saucony Ride ISO `
-  `Bikes`
-     `17481      | b6123981   | roadbike             | Family               | Brompton `
-     `3793       | b6123973   | roadbike             | None                 | Colnago Velo `
-     `3792       | b6123970   | mtb                  | None                 | Giant Team MTB `
-     `17480      | b6796903   | roadbike             | Family               | Trek Rad `
-     `16580      | b6123967   | roadbike             | None                 | Votec VRX Pro `
-  `Unspecified`
-     `9991       | None       | None                 | None                 | Sole Runner FX `
-     `10274      | None       | None                 | None                 | TACX Antares `
+EQUIPMENTS
+    VELOHERO-ID | STRAVA-ID  | ACTIVITY TYPE        | TRAINING TYPE        | NAME 
+  Shoes
+     17836      | g5418148   | run                  | None                 | Laufschuhe Saucony Ride ISO 
+  Bikes
+     17481      | b6123981   | roadbike             | Family               | Brompton 
+     3793       | b6123973   | roadbike             | None                 | Colnago Velo 
+     3792       | b6123970   | mtb                  | None                 | Giant Team MTB 
+     17480      | b6796903   | roadbike             | Family               | Trek Rad 
+     16580      | b6123967   | roadbike             | None                 | Votec VRX Pro 
+  Unspecified
+     9991       | None       | None                 | None                 | Sole Runner FX 
+     10274      | None       | None                 | None                 | TACX Antares 
+
 
 
 Now setup heroscript for download and archive directories:
