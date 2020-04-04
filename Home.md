@@ -89,10 +89,10 @@ $ Mapped all (8) Velohero's to Strava's equipments by name.
 
 Use list to show the created data. It shoud be something like this:
 
-TYPES  
-  Velohero-ID   75109: Etappe   
-  Velohero-ID    7437: Family  
-  Velohero-ID    7434: Kollegenrunde  
+`TYPES  `
+  `Velohero-ID   75109: Etappe `  
+>   Velohero-ID    7437: Family  
+>   Velohero-ID    7434: Kollegenrunde  
   Velohero-ID    7436: Leistungstest  
   Velohero-ID    7433: Pendel <=== Maps STRAVA commute flag  
   Velohero-ID    7435: Rolle <=== Maps STRAVA indoor flag  
