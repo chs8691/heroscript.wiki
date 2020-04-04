@@ -1,5 +1,5 @@
 
-[[/chs8691/heroscript/blob/master/design/Diagram.png|Overview]]
+[[/design/Diagram.png|Overview]]
 # heroscript
 Console tool for upload tcx activities to velohero by merging Strava activity values.
 
