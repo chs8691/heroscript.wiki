@@ -90,9 +90,7 @@ $ Mapped all (8) Velohero's to Strava's equipments by name.
 Use list to show the created data. It shoud be something like this:
 
 > TYPES
-
 >   Velohero-ID   75109: Etappe 
-
 >   Velohero-ID    7437: Family 
 
 >   Velohero-ID    7434: Kollegenrunde 
