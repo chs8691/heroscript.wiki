@@ -83,7 +83,7 @@ Waiting 10 sec for your authorization:  0
 
 ![Strava authorization for heroscript](https://github.com/chs8691/heroscript/blob/master/design/strava_authorization.png)
 
-After acception the rights, the master data will be merged:
+After accepting the rights, the master data will be merged:
 
 $ venv/bin/python main.py masterdata --list
 
