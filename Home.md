@@ -75,7 +75,19 @@ $ garmin-connect-export --username <YOUR-GARMIN-USER > --password <TOP-SECRET-PA
  
 This will download all new activities from Garmin Connect into your local directory '/home/chris/download'.
 
-Next, we will setup the master data.
+ 
+If heroscript should not use the default port 4312, specify another one:
+ 
+``` 
+$ venv/bin/python main.py config --port 4313
+``` 
+ 
+For Velohero you have to set the SSO-ID:
+``` 
+$ venv/bin/python main.py config -vs feQfmIHT6IVH1GI9SD32BIhaUpwTaQguuzE7XXa2
+``` 
+
+Now we can setup the master data.
 
 Velohero's Training Types will be used in heroscript (later on, it is shown how to set a training type in a Strava activity):
 
@@ -132,6 +144,7 @@ TYPES
       * 9991       | None       | None                 | None                 | Sole Runner FX  
       * 10274      | None       | None                 | None                 | TACX Antares  
 ```
+You can set training types in your Strava activity, see below.
 
 Now setup heroscript for download and archive directories:
  
@@ -139,18 +152,7 @@ Now setup heroscript for download and archive directories:
 $ venv/bin/python main.py config --load_dir=/home/chris/download/
 $ venv/bin/python main.py config --archive_dir=/home/chris/archive/
 ``` 
- 
-If heroscript should not use the default port 4312, specify another one:
- 
-``` 
-$ venv/bin/python main.py config --port 4313
-``` 
- 
-For Velohero you have to set the SSO-ID:
-``` 
- $ venv/bin/python main.py config -vs feQfmIHT6IVH1GI9SD32BIhaUpwTaQguuzE7XXa2
-``` 
- 
+
  
  
  
