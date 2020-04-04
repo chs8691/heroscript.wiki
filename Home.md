@@ -22,18 +22,19 @@ You need Python 3.x on your local machine. The scripting is done on Ubuntu and s
 ## Velohero
 You need a Velohero account, of course. Set up heroscript with the Single-Sign-On ID from Velohero / Hello / Single-Sign-On / Single Sign On ID. For instance: 
  
-> $ heroscript config --velohero_sso_id kdRfmIHT6IVH1GI12345BIhaUpwTaQguuzE7FFs4   
+``` $ heroscript config --velohero_sso_id kdRfmIHT6IVH1GI12345BIhaUpwTaQguuzE7FFs4   ``` 
 
 ## STRAVA
 For STRAVA, you need an to create an API whith a call back domain 'localhost'. From this API, you need the client ID and the Client Secret. Configure heroscript with this values:
 
-> $ venv/bin/python main.py config --strava_client_id 12345  
-> $ venv/bin/python main.py config --strava_client_secret 509d7ed7ab29c93bb12345a05f3a1627c57e413f  
+``` 
+$ venv/bin/python main.py config --strava_client_id 12345  
+$ venv/bin/python main.py config --strava_client_secret 509d7ed7ab29c93bb12345a05f3a1627c57e413f  ``` 
 
 ## Local Web Server
 A local webserver is used for STRAVA authentication. This server has a default port '4312' but can be change with the config command. For instance:
 
-> $ venv/bin/python main.py config --port 4444  
+``` $ venv/bin/python main.py config --port 4444  ``` 
 
 # Install
 Clone the repository and open a shell
@@ -89,7 +90,9 @@ After accepting the rights, the master data will be merged.
 
 Use list to show the created data. It shoud be something like this:
 
-``` TYPES  
+``` 
+$ venv/bin/python main.py masterdata --list  
+TYPES  
    * Velohero-ID   75109: Etappe 
    * Velohero-ID    7437: Family  
    * Velohero-ID    7434: Kollegenrunde  
@@ -101,14 +104,17 @@ Use list to show the created data. It shoud be something like this:
    
  EQUIPMENTS  
      * VELOHERO-ID | STRAVA-ID  | ACTIVITY TYPE        | TRAINING TYPE        | NAME   
+  
    Shoes  
       * 17836      | g5418148   | run                  | None                 | Laufschuhe Saucony Ride ISO  
+  
    Bikes  
       * 17481      | b6123981   | roadbike             | Family               | Brompton   
       * 3793       | b6123973   | roadbike             | None                 | Colnago Velo   
       * 3792       | b6123970   | mtb                  | None                 | Giant Team MTB  
       * 17480      | b6796903   | roadbike             | Family               | Trek Rad  
-      * 16580      | b6123967   | roadbike             | None                 | Votec VRX Pro  
+      * 16580      | b6123967   | roadbike             | None                 | Votec VRX Pro    
+  
    Unspecified  
       * 9991       | None       | None                 | None                 | Sole Runner FX  
       * 10274      | None       | None                 | None                 | TACX Antares  
