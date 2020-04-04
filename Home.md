@@ -153,11 +153,72 @@ $ venv/bin/python main.py config --load_dir=/home/chris/download/
 $ venv/bin/python main.py config --archive_dir=/home/chris/archive/
 ``` 
 
+After this setup, we can start processing the activities. Use the load command to read the first TCX file from the load directory into 'Stage' and add the activity data from Strava:
  
+``` 
+$ venv/bin/python main.py load --strava  
+File loaded: /home/chris/download/20190125-070251-activity_3328238068.tcx  
+Found activity on Strava  
+``` 
+
+Take a look at the 'stage':
+
+``` 
+$ venv/bin/python main.py show  
+File Name              : /home/chris/download/20190125-070251-activity_3328238068.tcx   
+--- ATTRIBUTES ---  
+Activity Type          : run (original: running)  
+Training Type          : Training  
+Route Name             : None  
+Equipment Names        : ['Laufschuhe Saucony Ride ISO']  
+Name                   : 'Lauf am Morgen'  
+Comment                : 'None'  
+  
+Started at (GMT)       : Fri 19-01-25 06:02  
+Distance               : 6.7 km  
+Duration               : 01:02:45 h  
+Velocity - Pace (total): 6.4 km/h - 09:22/km  
+Altitude               : ▲ 166 ▼ 167  [141..240] meters  
+--- STRAVA ---
+Activity ID            : 2101666553  
+Activity Name          : Lauf am Morgen  
+Description (generated):  
+    ▲ 19.6 m/km  
+    Powered by https://github.com/chs8691/heroscript  
+--- STATUS ---  
+Velohero Workout ID    : None  
+Archived to            : None  
+``` 
+
+Heroscript reads the Strava activity and tries to map activity type, training type, name, equipment.
+Some attributes can be changes with the set command. 
+
+To finalize this activity, use 'transfer' to:  
+* upload to Velohero  
+* update Strava's description  
+* move the TCX file to the archive  
+
+``` 
+$ venv/bin/python main.py transfer --velohero --strava --archive  
+``` 
+That's all and the next load can be done. 
+
+## Strava's activity
+To make this mapping work, the activity in Strava has to be maintained before the load is started. 
+
+The activity type will be set automatically by Strava's equipment type.
+
+There are three ways to set the training type:
+The commute label will be mapped to training type 'commute' (or Pendel). Or the training type can be set by the equipment's note. For instance to map an activity to training type 'Family' by a specific equipment usage, just set the this note:
+
+``` 
+ heroscript.training_type='family'
+```
+The third way for setting the training type is a title prefix. For instance the training type 'Etappe':
+
+![Training Type as Prefix](https://github.com/chs8691/heroscript/blob/master/design/strava-title.png)
  
- 
-
-
-
+# Conclusion
+Heroscript
 
 
