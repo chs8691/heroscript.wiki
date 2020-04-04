@@ -90,7 +90,7 @@ After accepting the rights, the master data will be merged.
 Use list to show the created data. It shoud be something like this:
 
 > TYPES  
->   * Velohero-ID   75109: Etappe  
+>   `* Velohero-ID   75109: Etappe  `
 >   * Velohero-ID    7437: Family  
 >   * Velohero-ID    7434: Kollegenrunde  
 >   * Velohero-ID    7436: Leistungstest  
