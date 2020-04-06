@@ -218,7 +218,4 @@ The third way for setting the training type is a title prefix. For instance the 
 
 ![Training Type as Prefix](https://github.com/chs8691/heroscript/blob/master/design/strava-title.png)
  
-# Conclusion
-Heroscript
-
 
