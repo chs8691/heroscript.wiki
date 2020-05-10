@@ -1,18 +1,22 @@
-# heroscript
-Console tool for upload tcx activities to velohero by merging Strava activity values.
+# Heroscript
+Browser tool for downloading TCX files from Garmin connect and uploading to Velohero by merging Strava activity values. The files can be archived to your locale storage too.
 
 # Introducing
 Velohero is a platform to store your activity files (e.g. TCX). You can maintain additional data like training type, equipments etc. But you have to upload and maintain it by hand (tapikiik dosn't work fine). 
 
-Strava has a nice app and is good for beeing connected with other athletes. My Garmin device sends the activity directly to Strava, so I can edit the activity data directly (Setting a proper name, used equipment etc.)
+Strava has a nice app and is good for being connected with other athletes. My Garmin device sends the activity directly to Strava (via Garmin Connect), so I can edit the activity data directly (setting a proper name, used equipment etc.)
 
-Heroscript is the bridge between Strava/Garmin to Velohero. It tooks the original TCX file from Garmin, adds the activity settings from Strava, so it can be updloaded without doing any additional value settings. After that, the TCX file will be archived on my local storage server. To bring this concept to work, all activity values have to be set in Strava.
+Heroscript is the bridge between Strava/Garmin and Velohero. It tooks the original TCX file from Garmin, adds the activity settings from Strava, so it can be uploaded without doing any additional value settings. After that, the TCX file will be archived on my local storage server (ftp supported). To bring this concept to work, all activity values have to be set in Strava.
 
-Downloading from Garmin is out of scope, I use a fork of garmin-connect-export to download all new activities.
-
-Heroscript is not a ready-to-use GUI application for the normal athlete. It is a tailored console script, designed for just my specific use case. But may be you have a similar constellation, so this script can help you as a starting point.
+For Downloading from Garmin, a [fork](https://github.com/chs8691/garmin-connect-export) of [garmin-connect-export](https://github.com/pe-st/garmin-connect-export) to download all new activities. 
 
 ![Overview](https://github.com/chs8691/heroscript/blob/master/design/Diagram.png)
+
+With the small web client, Heroscript can be used directly with your mobile device. Use the Termux app and install Heroscript directly from GitHub.
+
+![Mobile Usage](https://github.com/chs8691/heroscript/blob/master/design/MobileClientDiagram.png)
+
+But Heroscript has not the approach to be ready-to-use application for the normal athlete. It is a tailored console script, designed for just my specific use case. But may be you have a similar constellation, so this script can help you as a starting point.
 
 # Preconditions
 
