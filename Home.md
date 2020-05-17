@@ -1,5 +1,5 @@
 # Heroscript
-Browser tool for downloading TCX files from Garmin connect and uploading to Velohero by merging Strava activity values. The files can be archived to your locale storage too.
+Console based browser tool for downloading TCX files from Garmin connect and uploading to Velohero by merging Strava activity values. The files can be archived to your locale storage too.
 
 # Introducing
 Velohero is a platform to store your activity files (e.g. TCX). You can maintain additional data like training type, equipments etc. But you have to upload and maintain it by hand (tapikiik dosn't work fine). 
@@ -8,7 +8,7 @@ Strava has a nice app and is good for being connected with other athletes. My Ga
 
 Heroscript is the bridge between Strava/Garmin and Velohero. It tooks the original TCX file from Garmin, adds the activity settings from Strava, so it can be uploaded without doing any additional value settings. After that, the TCX file will be archived on my local storage server (ftp supported). To bring this concept to work, all activity values have to be set in Strava.
 
-For Downloading from Garmin, a [fork](https://github.com/chs8691/garmin-connect-export) of [garmin-connect-export](https://github.com/pe-st/garmin-connect-export) to download all new activities. 
+For Downloading from Garmin Connect, a [fork](https://github.com/chs8691/garmin-connect-export) of [garmin-connect-export](https://github.com/pe-st/garmin-connect-export) to download all new activities is used. 
 
 ![Overview](https://github.com/chs8691/heroscript/blob/master/design/Diagram.png)
 
