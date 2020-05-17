@@ -22,8 +22,15 @@ But Heroscript has not the approach to be ready-to-use application for the norma
 Download and install [Termux](https://termux.com/).
 
 In Termux, install git and clone this repository:
-`pkg install git
-git clone https://github.com/chs8691/heroscript.git`
+```
+pkg install git
+git clone https://github.com/chs8691/heroscript.git
+```
+```
+pkg install python
+python3 -m venv ~/heroscript/venv
+
+```
 
 # Installation script on a locale computer
 Use this instruction to bring the Python script to work on a Linux computer.
