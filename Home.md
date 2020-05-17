@@ -19,7 +19,11 @@ With the small web client, Heroscript can be used directly with your mobile devi
 But Heroscript has not the approach to be ready-to-use application for the normal athlete. It is a tailored console script, designed for just my specific use case. But may be you have a similar constellation, so this script can help you as a starting point.
 
 # Install on Android Termux
-Download and Install [Termux](https://termux.com/)
+Download and install [Termux](https://termux.com/).
+
+In Termux, install git and clone this repository:
+`pkg install git
+git clone https://github.com/chs8691/heroscript.git`
 
 # Installation script on a locale computer
 Use this instruction to bring the Python script to work on a Linux computer.
