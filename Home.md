@@ -18,7 +18,10 @@ With the small web client, Heroscript can be used directly with your mobile devi
 
 But Heroscript has not the approach to be ready-to-use application for the normal athlete. It is a tailored console script, designed for just my specific use case. But may be you have a similar constellation, so this script can help you as a starting point.
 
-# Installation script on locale computer
+# Install on Android Termux
+Download and Install [Termux](https://termux.com/)
+
+# Installation script on a locale computer
 Use this instruction to bring the Python script to work on a Linux computer.
 
 ## Python
@@ -71,7 +74,7 @@ Let's take a look at the same workflow diagram from above. But now with the hero
 ![Overview](https://github.com/chs8691/heroscript/blob/master/design/commands.png)
 
 
-### Example
+### Usage Example
 Step by step example to show how it works. If you want to download the latest activities from Garmin in the in-directory, you can do this with ![chs8691/garmin-connect-export](https://github.com/chs8691/garmin-connect-export). This is forked from pe-st's one and can download only new activities:
 
 ``` 
