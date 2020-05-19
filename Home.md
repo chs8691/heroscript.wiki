@@ -37,12 +37,13 @@ python3 -m venv heroscript/venv
 # Start venv
 source heroscript/venv/bin.activate 
 
+# Needed for lxml, s. https://github.com/termux/termux-app/issues/8
+pip install wheel
+pkg install libxml2 libxslt 
+
 # Install packages in venv
 pip install -r heroscript/requirements.txt 
 
-# S. https://github.com/termux/termux-app/issues/8
-pip install wheel
-pkg install libxml2 libxslt 
 ```
 
 # Installation script on a locale computer
