@@ -26,10 +26,12 @@ In Termux, install git and clone this repository:
 pkg install git
 git clone https://github.com/chs8691/heroscript.git
 ```
+Setup 
 ```
-pkg install python
-python3 -m venv ~/heroscript/venv
-
+pkg install python      # Install Python3 on Termux
+python3 -m venv heroscript/venv     # Create virtual environment for heroscript
+source heroscript/venv/bin.activate     # Start venv
+pip install -r heroscript/reqirements.txt # Install packages in venv
 ```
 
 # Installation script on a locale computer
