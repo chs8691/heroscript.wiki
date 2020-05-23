@@ -26,16 +26,23 @@ In Termux, install git and clone this repository:
 pkg install git
 git clone https://github.com/chs8691/heroscript.git
 ```
-## Setup venv
+## Setup 
 ```
+git clone https://github.com/chs8691/garmin-connect-export.git
+
 # Install Python3 on Termux
 pkg install python      
 
-# Create virtual environment for heroscript
-python3 -m venv heroscript/venv     
+cd heroscript
+mkdir archive
+mkdir download
+mkdir download/in
 
-# Start venv
-source heroscript/venv/bin/activate 
+# Create virtual environment for heroscript
+python3 -m venv venv     
+
+# Start venv to install the packages (see https://github.com/termux/termux-app/issues/8)
+source venv/bin/activate 
 
 # Needed for lxml, s. https://github.com/termux/termux-app/issues/8
 pip install wheel
@@ -43,8 +50,15 @@ pkg install libxml2 libxslt
 
 # Install packages in venv
 pip install -r heroscript/requirements.txt 
+deactivate 
 
+# Doesn't work in venv mode (?)
+venv/bin/pip install flask
 ```
+
+## Starting heroscript
+On Termux step into 
+
 
 # Installation script on a locale computer
 Use this instruction to bring the Python script to work on a Linux computer.
