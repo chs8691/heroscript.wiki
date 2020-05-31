@@ -25,40 +25,40 @@ In Termux, install git and clone this repository:
 ```
 pkg install git
 git clone https://github.com/chs8691/heroscript.git
-```
-## Setup 
-```
-git clone https://github.com/chs8691/garmin-connect-export.git
-
-# Install Python3 on Termux
-pkg install python      
-
 cd heroscript
-mkdir archive
-mkdir download
-mkdir download/in
+./setup_termux.sh
+... #Follow the instructions...
+```
+## heroscript configuration script
+The config values can be set with the web client. But it is easier, if there is a config script, e.g. in the android download directory. A template for this script config_heroscript.sh:
+```
+#!/bin/bash
 
-# Create virtual environment for heroscript
-python3 -m venv venv     
+echo "Configure heroscript with my private settings"
+~/heroscript/venv/bin/python ~/heroscript/main.py config --velohero_sso_id mysecretheroscriptssoid
+~/heroscript/venv/bin/python ~/heroscript/main.py config --garmin_connect_username mygarminconnectuser
+~/heroscript/venv/bin/python ~/heroscript/main.py config --garmin_connect_password mytopsecretpassword
 
-# Start venv to install the packages (see https://github.com/termux/termux-app/issues/8)
-source venv/bin/activate 
+# Archiving to local server storage via ftp
+~/heroscript/venv/bin/python ~/heroscript/main.py config --archive_dir 'use ftp host=mylocalserverhost username=mylocalserveruser password=topsecretpassword dir=/ChristianDok/Freizeit/Sport/Trainingsdaten/tcx/{YYYY}'
 
-# Needed for lxml, s. https://github.com/termux/termux-app/issues/8
-pip install wheel
-pkg install libxml2 libxslt 
+# Add comment to the Strava activity by training type
+~/heroscript/venv/bin/python ~/heroscript/main.py config --strava_description 'training_type(pendel)?https://flic.kr/s/aHsm3QRWjT'
 
-# Install packages in venv
-pip install -r heroscript/requirements.txt 
-deactivate 
-
-# Doesn't work in venv mode (?)
-venv/bin/pip install flask
+# Add comment to the Strava activity by description
+~/heroscript/venv/bin/python ~/heroscript/main.py config --strava_description 'strava_name(die runde stunde)?https://www.instagram.com/explore/tags/dierundestunde/'
+```
+Execute the script
+```
+cp ../storage/downloads/config_heroscript.sh .
+chmod a+x config_heroscript.sh
+./config_heroscript.sh
 ```
 
 ## Starting heroscript
-On Termux step into 
-
+```
+./start_flask.sh
+```
 
 # Installation script on a locale computer
 Use this instruction to bring the Python script to work on a Linux computer.
