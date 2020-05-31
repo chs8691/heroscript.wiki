@@ -29,7 +29,7 @@ cd heroscript
 ./setup_termux.sh
 ... #Follow the instructions...
 ```
-## heroscript configuration script
+## heroscript configuration script (optional)
 The config values can be set with the web client. But it is easier, if there is a config script, e.g. in the android download directory. A template for this script config_heroscript.sh:
 ```
 #!/bin/bash
